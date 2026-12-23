@@ -1097,6 +1097,70 @@ document.getElementById("saleDetails").hidden = false;
 }
 
 
+function printReceiptOnly() {
+
+    let content = document.getElementById("saleDetailsContent").innerHTML;
+
+    let printWindow = window.open("", "_blank");
+
+    printWindow.document.write(`
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>BingoSale Receipt</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    color: #222;
+                    background: white;
+                    padding: 15px;
+                }
+
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin-top: 20px;
+                }
+
+                th, td {
+                    border: 1px solid #555;
+                    padding: 7px;
+                    text-align: center;
+                }
+
+                th {
+                    background: #eee;
+                }
+
+                .receipt {
+                    max-width: 800px;
+                    margin: auto;
+                }
+
+                button {
+                    display: none;
+                }
+
+                @page {
+                    size: A4;
+                    margin: 10mm;
+                }
+            </style>
+        </head>
+        <body>
+            ${content}
+        </body>
+        </html>
+    `);
+
+    printWindow.document.close();
+
+    printWindow.onload = function() {
+        printWindow.focus();
+        printWindow.print();
+    };
+}
+
 
 function backToSalesHistory() {
 
