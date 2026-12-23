@@ -587,11 +587,45 @@ function loadSalesHistory() {
         });
 
         tbody.appendChild(row);
-      updateHistorySummary();
-
     });
 }
 
+function updateHistorySummary() {
+
+    let rows = document.querySelectorAll(
+        "#salesHistoryBody tr"
+    );
+
+    let total = 0;
+    let deposit = 0;
+    let online = 0;
+    let balance = 0;
+
+    rows.forEach(function(row) {
+
+        if (row.style.display === "none") return;
+
+        let cells = row.querySelectorAll("td");
+
+        total += Number(cells[4].textContent) || 0;
+        deposit += Number(cells[5].textContent) || 0;
+        online += Number(cells[6].textContent) || 0;
+        balance += Number(cells[7].textContent) || 0;
+
+    });
+
+    document.getElementById("historyTotal").textContent =
+        total.toFixed(2);
+
+    document.getElementById("historyCash").textContent =
+        deposit.toFixed(2);
+
+    document.getElementById("historyOnline").textContent =
+        online.toFixed(2);
+
+    document.getElementById("historyBalance").textContent =
+        balance.toFixed(2);
+}
 
 function searchSalesHistory() {
 
