@@ -1137,9 +1137,14 @@ function printReceiptOnly() {
                     margin: auto;
                 }
 
-                button {
-                    display: none;
-                }
+               button {
+    display: inline-block;
+}
+@media print {
+    button {
+        display: none !important;
+    }
+}
 
                 @page {
                     size: A4;
