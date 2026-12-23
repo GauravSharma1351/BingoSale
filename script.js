@@ -1093,7 +1093,7 @@ document.getElementById("brandPage").hidden = true;
 document.getElementById("saleDetails").hidden = false;
   document.getElementById("saleDetails").style.display = "block";
 
-    window.print();
+    printReceiptOnly();
 }
 
 
