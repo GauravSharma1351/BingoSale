@@ -533,6 +533,7 @@ function loadSalesHistory() {
         row.innerHTML = `
             <td>${sale.saleId}</td>
             <td>${sale.date}</td>
+            <td>${sale.time || "Old Record"}</td>
             <td>${sale.customerId}</td>
             <td>${sale.customerName}</td>
             <td>${total.toFixed(2)}</td>
