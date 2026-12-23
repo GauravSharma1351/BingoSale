@@ -1124,6 +1124,11 @@ function exportSalesPDF() {
     report.innerHTML = `
         <h2 style="text-align:center;">Bingo Sale</h2>
         <h3 style="text-align:center;">Sales History Report</h3>
+        <p style="text-align:right;">
+    Report Date: ${new Date().toLocaleDateString('en-IN')}
+    <br>
+    Report Time: ${new Date().toLocaleTimeString('en-IN')}
+</p>
         <div style="
     display:flex;
     justify-content:space-between;
