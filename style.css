@@ -278,3 +278,38 @@ section {
         color: black !important;
     }
 }
+
+@media print {
+
+    body * {
+        visibility: hidden !important;
+    }
+
+    #saleDetails,
+    #saleDetails * {
+        visibility: visible !important;
+    }
+
+    #saleDetails {
+        display: block !important;
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        background: white !important;
+    }
+
+    #saleDetailsContent {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    #saleDetails button {
+        display: none !important;
+    }
+
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+}
