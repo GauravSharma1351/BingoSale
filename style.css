@@ -243,3 +243,38 @@ section {
     border: 1px solid #ccc;
     border-radius: 6px;
 }
+
+@media print {
+
+    body * {
+        visibility: hidden !important;
+    }
+
+    #salesPDFReport,
+    #salesPDFReport * {
+        visibility: visible !important;
+    }
+
+    #salesPDFReport {
+        display: block !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        background: white !important;
+        color: black !important;
+    }
+
+    #salesPDFReport table {
+        display: table !important;
+        width: 100% !important;
+        border-collapse: collapse !important;
+    }
+
+    #salesPDFReport th,
+    #salesPDFReport td {
+        border: 1px solid black !important;
+        padding: 6px !important;
+        color: black !important;
+    }
+}
