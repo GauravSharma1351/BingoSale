@@ -1155,9 +1155,60 @@ function exportSalesPDF() {
 }
 
 
-
-
 function testPrint() {
     alert("Print Function Started!");
     window.print();
+}
+
+function importBackup() {
+    document.getElementById("backupFile").click();
+}
+
+function loadBackupFile(event) {
+
+    let file = event.target.files[0];
+
+    if (!file) return;
+
+    let reader = new FileReader();
+
+    reader.onload = function(e) {
+
+        try {
+
+            let backup = JSON.parse(e.target.result);
+
+            if (!backup.customers || !backup.brands || !backup.sales) {
+                alert("Invalid Backup File!");
+                return;
+            }
+
+            localStorage.setItem(
+                "customers",
+                JSON.stringify(backup.customers)
+            );
+
+            localStorage.setItem(
+                "brands",
+                JSON.stringify(backup.brands)
+            );
+
+            localStorage.setItem(
+                "sales",
+                JSON.stringify(backup.sales)
+            );
+
+            alert("Old Data Imported Successfully!");
+
+            location.reload();
+
+        } catch (error) {
+
+            alert("Backup File Error!");
+
+        }
+
+    };
+
+    reader.readAsText(file);
 }
