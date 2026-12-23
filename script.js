@@ -470,8 +470,13 @@ function saveSale() {
             saleId: Date.now(),
             customerId: customerId,
             customerName: customerName,
-            date: new Date().toLocaleDateString(),
-            items: items
+            date: new Date().toLocaleDateString('en-IN'),
+time: new Date().toLocaleTimeString('en-IN', {
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: true
+}),
+items: items
         };
 
         sales.push(sale);
