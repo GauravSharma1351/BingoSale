@@ -1124,6 +1124,33 @@ function exportSalesPDF() {
     report.innerHTML = `
         <h2 style="text-align:center;">Bingo Sale</h2>
         <h3 style="text-align:center;">Sales History Report</h3>
+        <div style="
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+    border:1px solid black;
+    padding:12px;
+">
+    <div>
+        <b>Total Sales</b><br>
+        ₹${document.getElementById("historyTotal").textContent}
+    </div>
+
+    <div>
+        <b>Cash Deposit</b><br>
+        ₹${document.getElementById("historyCash").textContent}
+    </div>
+
+    <div>
+        <b>Online Payment</b><br>
+        ₹${document.getElementById("historyOnline").textContent}
+    </div>
+
+    <div>
+        <b>Total Balance</b><br>
+        ₹${document.getElementById("historyBalance").textContent}
+    </div>
+</div>
         <table style="width:100%; border-collapse:collapse;">
             <thead>
                 ${document.querySelector(
