@@ -588,6 +588,7 @@ function loadSalesHistory() {
 
         tbody.appendChild(row);
     });
+    updateHistorySummary();
 }
 
 function updateHistorySummary() {
