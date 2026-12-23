@@ -123,12 +123,16 @@ function selectCustomer() {
 function openSalePage() {
 
     document.getElementById("registrationPage").hidden = true;
-
     document.getElementById("brandPage").hidden = true;
-
     document.getElementById("salesHistoryPage").hidden = true;
 
+    document.getElementById("saleDetails").hidden = true;
+    document.getElementById("saleDetails").style.display = "none";
+
     document.getElementById("salePage").hidden = false;
+    document.getElementById("salePage").style.display = "block";
+
+    document.getElementById("saleDetailsContent").innerHTML = "";
 
     loadCustomers();
 }
