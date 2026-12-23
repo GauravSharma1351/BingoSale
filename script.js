@@ -491,9 +491,10 @@ items: items
     addSaleRow();
 
     updateGrandTotal();
+    openSalesHistory();
 
 }
-openSalesHistory();
+
 
 
 function openSalesHistory() {
