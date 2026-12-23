@@ -1165,8 +1165,16 @@ function printReceiptOnly() {
 function backToSalesHistory() {
 
     document.getElementById("saleDetails").hidden = true;
+    document.getElementById("saleDetails").style.display = "none";
+
+    document.getElementById("salePage").hidden = true;
+    document.getElementById("registrationPage").hidden = true;
+    document.getElementById("brandPage").hidden = true;
 
     document.getElementById("salesHistoryPage").hidden = false;
+    document.getElementById("salesHistoryPage").style.display = "block";
+
+    document.getElementById("saleDetailsContent").innerHTML = "";
 
     loadSalesHistory();
 }
