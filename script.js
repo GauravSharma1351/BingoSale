@@ -608,10 +608,10 @@ function updateHistorySummary() {
 
         let cells = row.querySelectorAll("td");
 
-        total += Number(cells[4].textContent) || 0;
-        deposit += Number(cells[5].textContent) || 0;
-        online += Number(cells[6].textContent) || 0;
-        balance += Number(cells[7].textContent) || 0;
+        total += Number(cells[5].textContent) || 0;
+        deposit += Number(cells[6].textContent) || 0;
+        online += Number(cells[7].textContent) || 0;
+        balance += Number(cells[8].textContent) || 0;
 
     });
 
