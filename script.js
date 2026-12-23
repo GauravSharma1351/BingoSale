@@ -493,6 +493,7 @@ items: items
     updateGrandTotal();
 
 }
+openSalesHistory();
 
 
 function openSalesHistory() {
