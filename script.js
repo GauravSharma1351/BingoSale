@@ -642,8 +642,8 @@ function searchSalesHistory() {
 
         let saleId = row.cells[0].textContent.toLowerCase();
         let saleDate = row.cells[1].textContent.trim();
-        let customerId = row.cells[2].textContent.toLowerCase();
-        let customerName = row.cells[3].textContent.toLowerCase();
+       let customerId = row.cells[3].textContent.toLowerCase();
+let customerName = row.cells[4].textContent.toLowerCase();
 
         let parts = saleDate.split(/[\/.-]/);
         let formattedDate = "";
