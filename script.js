@@ -842,9 +842,8 @@ function viewSaleDetails(saleId) {
     html += "</table>";
 
     document.getElementById("saleDetailsContent").innerHTML = html;
-    
 
-    let printBtn = document.createElement("button");
+let printBtn = document.createElement("button");
 
 printBtn.type = "button";
 printBtn.textContent = "Print Receipt";
@@ -854,14 +853,18 @@ printBtn.addEventListener("click", function() {
 });
 
 document.getElementById("saleDetailsContent")
-.appendChild(printBtn);
-  
-    document.getElementById("saleDetails").hidden = false;
+    .appendChild(printBtn);
 
-    document.getElementById("saleDetails")
-        .scrollIntoView({ behavior: "smooth" });
-}
+document.getElementById("salePage").hidden = true;
+document.getElementById("salesHistoryPage").hidden = true;
+document.getElementById("registrationPage").hidden = true;
+document.getElementById("brandPage").hidden = true;
 
+document.getElementById("saleDetails").hidden = false;
+document.getElementById("saleDetails").style.display = "block";
+
+document.getElementById("saleDetails")
+    .scrollIntoView({ behavior: "smooth" });
 
 
 function printSaleReceipt(saleId) {
