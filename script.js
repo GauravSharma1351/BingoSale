@@ -477,7 +477,11 @@ alert("Saved Time: " + sale.time);
             saleId: Date.now(),
             customerId: customerId,
             customerName: customerName,
-            date: new Date().toLocaleDateString('en-IN'),
+            date: new Date().toLocaleDateString('en-IN', {
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric'
+}),
 time: new Date().toLocaleTimeString('en-IN', {
     hour: '2-digit',
     minute: '2-digit',
