@@ -1,7 +1,11 @@
-
+window.onerror = function(message, source, line) {
+    alert("JavaScript Error: " + message + " | Line: " + line);
+};
 // ==================================
 // CUSTOMER FUNCTIONS
 // ==================================
+
+
 let editingSaleId = null;
 // Get saved customers
 function getCustomers() {
