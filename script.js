@@ -462,6 +462,9 @@ function saveSale() {
 
         localStorage.setItem("sales", JSON.stringify(sales));
 
+        console.log("Saved Sale Time:", sale.time);
+alert("Saved Time: " + sale.time);
+
         editingSaleId = null;
       document.getElementById("saveSaleBtn").textContent = "Save Sale";
 
