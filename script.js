@@ -1037,6 +1037,40 @@ margin: 20px 0;
     border-bottom: 1px solid #ddd;
 }
 
+.receipt table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.receipt th {
+    background: #263445;
+    color: white;
+    padding: 10px 6px;
+    border: 1px solid #263445;
+    text-align: center;
+}
+
+.receipt td {
+    padding: 9px 6px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.receipt tbody tr:nth-child(even) {
+    background: #f2f5f8;
+}
+
+.receipt tbody tr:nth-child(odd) {
+    background: white;
+}
+
+.receipt td:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+
 </style>
 
 <div class="receipt">
