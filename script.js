@@ -1071,6 +1071,23 @@ margin: 20px 0;
     font-weight: bold;
 }
 
+.receipt table tr:nth-child(even) {
+    background: #f2f5f8;
+}
+
+.receipt table tr:nth-child(odd) {
+    background: white;
+}
+
+.receipt table th {
+    background: #263445 !important;
+    color: white !important;
+}
+
+.receipt table td {
+    border: 1px solid #ccc;
+    padding: 9px 6px;
+}
 </style>
 
 <div class="receipt">
