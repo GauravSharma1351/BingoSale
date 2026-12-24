@@ -1030,6 +1030,8 @@ margin: 20px 0;
 }
 
 .receipt-info p {
+    width: calc(50% - 6px);
+    box-sizing: border-box;
     margin: 5px 0;
     padding: 7px;
     border-bottom: 1px solid #ddd;
