@@ -516,9 +516,18 @@ items: items
 function openSalesHistory() {
 
     document.getElementById("salePage").hidden = true;
+    document.getElementById("salePage").style.display = "none";
+
     document.getElementById("registrationPage").hidden = true;
     document.getElementById("brandPage").hidden = true;
-    document.getElementById("salesHistoryPage").hidden = false;
+
+    let history = document.getElementById("salesHistoryPage");
+    history.hidden = false;
+    history.style.display = "block";
+
+    let details = document.getElementById("saleDetails");
+    details.hidden = true;
+    details.style.display = "none";
 
     loadSalesHistory();
 }
