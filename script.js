@@ -842,6 +842,10 @@ function viewSaleDetails(saleId) {
     html += "</table>";
 
     document.getElementById("saleDetailsContent").innerHTML = html;
+    content = content.replace(
+    /th \{[\s\S]*?<\/style>/gi,
+    ""
+);
 
     let printBtn = document.createElement("button");
 
