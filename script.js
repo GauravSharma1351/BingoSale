@@ -1080,8 +1080,11 @@ margin: 20px 0;
 }
 
 .receipt table th {
-    background: #263445 !important;
-    color: white !important;
+    background: #172536 !important;
+    color: #ffffff !important;
+    padding: 10px 6px;
+    border: 1px solid #172536;
+    font-weight: bold;
 }
 
 .receipt table td {
