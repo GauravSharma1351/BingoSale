@@ -1210,6 +1210,7 @@ function printReceiptOnly() {
         <html>
         <head>
             <title>BingoSale Receipt</title>
+            
             <style>
                 body {
                     font-family: Arial, sans-serif;
@@ -1279,7 +1280,18 @@ td {
 table {
     border-collapse: collapse !important;
 }
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
 
+    th {
+        background-color: #172536 !important;
+        color: white !important;
+        border: 1px solid #172536 !important;
+    }
+}
                 
             </style>
         </head>
