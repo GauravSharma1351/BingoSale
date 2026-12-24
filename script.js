@@ -1019,6 +1019,20 @@ let receiptHTML = `
     .receipt-signature td:last-child {
         text-align: right;
     }
+
+    .receipt-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.receipt-info p {
+    margin: 5px 0;
+    padding: 7px;
+    border-bottom: 1px solid #ddd;
+}
+
 </style>
 
 <div class="receipt">
