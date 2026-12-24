@@ -124,13 +124,18 @@ function openSalePage() {
 
     document.getElementById("registrationPage").hidden = true;
     document.getElementById("brandPage").hidden = true;
-    document.getElementById("salesHistoryPage").hidden = true;
 
-    document.getElementById("saleDetails").hidden = true;
-    document.getElementById("saleDetails").style.display = "none";
+    let history = document.getElementById("salesHistoryPage");
+    history.hidden = true;
+    history.style.display = "none";
 
-    document.getElementById("salePage").hidden = false;
-    document.getElementById("salePage").style.display = "block";
+    let details = document.getElementById("saleDetails");
+    details.hidden = true;
+    details.style.display = "none";
+
+    let sale = document.getElementById("salePage");
+    sale.hidden = false;
+    sale.style.display = "block";
 
     document.getElementById("saleDetailsContent").innerHTML = "";
 
