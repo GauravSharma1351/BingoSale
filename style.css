@@ -128,6 +128,7 @@ section {
         visibility: visible;
     }
 
+    @media print {
     #saleDetails {
         display: block !important;
         position: absolute;
@@ -136,6 +137,7 @@ section {
         width: 100%;
         background: white;
     }
+}
 
     #saleDetailsContent {
         display: block;
