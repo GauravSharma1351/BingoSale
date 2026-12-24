@@ -922,18 +922,6 @@ rows += `
 
     
 let receiptHTML = `
-th {
-    background-color: #172536 !important;
-    color: #ffffff !important;
-    border: 2px solid #172536 !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-}
-
-td {
-    border: 1px solid #555 !important;
-}
-
 <style>
 
      .receipt {
