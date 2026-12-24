@@ -1022,7 +1022,7 @@ let receiptHTML = `
     </div>
 
     <p><b>Sale ID:</b> ${sale.saleId}</p>
-    <p><b>Date:</b> ${sale.date}</p>
+    <p><b>Entry Time:</b> ${sale.time || "Not Available"}</p>
     <p><b>Customer:</b> ${sale.customerName}</p>
     <p><b>Customer ID:</b> ${sale.customerId}</p>
     <p><b>Mobile Number:</b> ${mobile || "Not Available"}</p>
