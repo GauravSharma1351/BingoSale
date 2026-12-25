@@ -889,7 +889,7 @@ document.getElementById("saleDetails").style.display = "block";
 document.getElementById("saleDetails")
     .scrollIntoView({ behavior: "smooth" });
 
-
+}
 function printSaleReceipt(saleId) {
 
     let sales = JSON.parse(localStorage.getItem("sales") || "[]");
