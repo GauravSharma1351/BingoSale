@@ -315,8 +315,16 @@ function getBrands() {
 function openBrandPage() {
 
     document.getElementById("salePage").hidden = true;
+    document.getElementById("salePage").style.display = "none";
+
     document.getElementById("registrationPage").hidden = true;
+    document.getElementById("registrationPage").style.display = "none";
+
+    document.getElementById("salesHistoryPage").hidden = true;
+    document.getElementById("salesHistoryPage").style.display = "none";
+
     document.getElementById("brandPage").hidden = false;
+    document.getElementById("brandPage").style.display = "block";
 }
 
 // Save Brand
