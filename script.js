@@ -132,7 +132,10 @@ function selectCustomer() {
 function openSalePage() {
 
     document.getElementById("registrationPage").hidden = true;
+    document.getElementById("registrationPage").style.display = "none";
+
     document.getElementById("brandPage").hidden = true;
+    document.getElementById("brandPage").style.display = "none";
 
     let history = document.getElementById("salesHistoryPage");
     history.hidden = true;
