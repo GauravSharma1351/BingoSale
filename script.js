@@ -97,13 +97,17 @@ function loadCustomers() {
 // CUSTOMER NAME SELECTION
 const customerDropdown = document.getElementById("customerList");
 
-customerDropdown.addEventListener("change", function() {
+if (customerDropdown) {
 
-    let customerId = this.value;
+    customerDropdown.addEventListener("change", function() {
 
-    document.getElementById("saleCustomerId").value = customerId;
+        let customerId = this.value;
 
-});
+        document.getElementById("saleCustomerId").value = customerId;
+
+    });
+
+}
 
 // Customer Selection
 function selectCustomer() {
