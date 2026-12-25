@@ -1,3 +1,4 @@
+alert("SCRIPT STARTED");
 window.onerror = function(message, source, line) {
     alert("JavaScript Error: " + message + " | Line: " + line);
 };
